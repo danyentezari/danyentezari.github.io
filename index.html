@@ -79,6 +79,16 @@
         color: var(--text);
         text-decoration: none;
       }
+      .external-link {
+        white-space: nowrap;
+        text-decoration: underline;
+        text-underline-offset: 0.15em;
+      }
+      .external-link span {
+        display: inline-block;
+        margin-inline-start: 0.15em;
+        font-size: 0.8em;
+      }
       a:hover {
         text-decoration: underline;
       }
@@ -501,7 +511,7 @@
               <h1>Dany Entezari</h1>
               <p class="subtitle">
                 Mathematics of Information, <br />
-                Founder at <a href="https://www.bignumber.io" target="_blank" rel="noopener">Bignumber</a>, Computational Research
+                Founder at <a class="external-link" href="https://www.bignumber.io" target="_blank" rel="noopener">Bignumber<span aria-hidden="true">↗</span></a>, Computational Research
               </p>
               <a
                 class="btn"
@@ -542,7 +552,7 @@
           >
             <h2>About</h2>
             <p>
-              Dany Entezari is a mathematician and programmer specialized in mathematical statistics and information retrieval. He is the founder of <a href="https://www.bignumber.io" target="_blank" rel="noopener">Bignumber</a>, an AI research company focused on information retrieval and applications in the quantitative sciences. He has consulted and trained professionals in engineering and mathematics at Fortune 500 companies, universities, and government agencies—including IBM, AWS, Google, Halliburton, Cleveland Clinic, and Standard Chartered. MSc in High Performance Computing from the University of Edinburgh.
+              Dany Entezari is a mathematician and programmer specialized in mathematical statistics and information retrieval. He is the founder of <a class="external-link" href="https://www.bignumber.io" target="_blank" rel="noopener">Bignumber<span aria-hidden="true">↗</span></a>, an AI research company focused on information retrieval and applications in the quantitative sciences. He has consulted and trained professionals in engineering and mathematics at Fortune 500 companies, universities, and government agencies—including IBM, AWS, Google, Halliburton, Cleveland Clinic, and Standard Chartered. MSc in High Performance Computing from the University of Edinburgh.
             </p>
           </div>
 

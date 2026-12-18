@@ -14,11 +14,6 @@
       href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
     />
 
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.31.0/dist/tabler-icons.min.css"
-    />
-
     <meta
       property="og:title"
       content="Dany Entezari — Mathematics of Information"
@@ -89,11 +84,18 @@
         text-decoration: underline;
         text-underline-offset: 0.15em;
       }
-      .external-link .ti {
+      /* Material Symbols Outlined, open_in_new subset (Google, Apache 2.0) */
+      @font-face {
+        font-family: "Material Symbols Outlined";
+        src: url("data:font/ttf;base64,AAEAAAAOAIAAAwBgR1NVQiLgK44AAAKUAAAAcE9TLzJhaE8oAAAByAAAAGBTVEFUfXRs8gAAAwQAAABwY21hcOpd6eQAAAIoAAAAbGdhc3AAAAAQAAAA9AAAAAhnbHlmJloJ6wAAA3QAAAJKaGVhZDFSg2IAAAGQAAAANmhoZWEH4wcVAAABbAAAACRobXR4Ba0BYAAAAPwAAAAWbG9jYQN+AuoAAAEUAAAAFm1heHAALQFkAAABLAAAACBuYW1lOOphtQAABcAAAAJ6cG9zdAADAAEAAAFMAAAAIHByZXBoBoyFAAAA7AAAAAe4Af+FsASNAAABAAH//wAPA8AAyAB4AAAAbQA7AG0ARQBtABgALgAAAAAAJwBZAFkAbwCGAKEAywDwARkBJQAAAAEAAAAKAWMAIgAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAABAAAEIP+gAAADwP/0//QDzAPAAAAAAAAAAAAAAAAAAAAAAQABAAAAAv0vRyxmQl8PPPUAAgPAAAAAAOc9GVsAAAAA5z0ot//0/6UDzAPBAAAABgACAAAAAAAAAAQDwAGQAAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFCgEDAQICAgICAAAAARAAAAAAAAAAAAAAAEdPT0cAwAAg6J4EIP+gAAAEJgBbAAAAAQAAAAADwAPAAAAAIAArAAAAAgAAAAMAAAAUAAMAAQAAABQABABYAAAAEgAQAAMAAgAgAF8AZQBpAHAAd+iV6J7//wAAACAAXwBlAGkAbgB36JXonv///+L/qv+e/5v/l/+RF2wXYwABAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAKACQAMgACREZMVAAObGF0bgAOAAQAAAAA//8AAQAAAAFybGlnAAgAAAABAAAAAQAEAAcAAAABAAgAAQAEAAAACAABACQAAQAIAAEABAABAAsABwADAAUACQAEAAUACQAFAAMACAABAAEABgABAAEACAAEAAAAFAAEAAAANAACRklMTAEAAABHUkFEAQEAAW9wc3oBAgACd2dodAEDAAMAMAAkABgACAADAAMAAgACAZAAAAK8AAAAAQACAAIBCwAYAAAAAQABAAIBCgAAAAAAAQAAAAIBCgAAAAAABQDIAAAC+APAAAMABgAJAAwADwAAMxEhESUTAwERAwMhAzUTIcgCMP4gsrIBkLLIAWSysP6gA8D8QHwBZAFm/TYCyv6c/m4BZFoBYgAAAgB4AHgDSANIABsAJAAANyImNRE0NjMhFSEwMDERMDAxITAwMREzERQGIyUnASM1IREjNcghLy8hARj+6AIwUC8h/ow4AXSQARhQeC8hAjAhL1D90AEY/ughL9Q4AXRQ/uiQAAEAbQAAA5ACqwALAAAzESEVIRUhFSEVIRVtAxv9PwJs/ZQCyQKrS9tK8kkAAQA7AAADhQKrAAsAADM1IREhNSEVIREhFTsBeP6IA0r+iAF4SgIXSkr96UoAAAEAbQAAA1MCqwANAAAzETMBMycRMxEjASMXEW1eAjIEBFZf/dEEAgKr/b4/AgP9VQI/QP4BAAIARf/xA3wCuAANABsAAAUiJjU1NDYzMhYVFRQGJzI2NTU0JiMiBhUVFBYB4aj09Kin9PSnhLy8hIa7vA+lthG2pae0EbSnTn6PEY9/fpARkH0AAAIAbQAAA5ECqwANABUAADMRITIeAhQOAiMhEREhMjY0JiMhbQIFMmZSNTRTZjL+VQGrRIGDQv5VAqsVMFB2UDAV/vUBVTOmMgAAAQAY//sDqAKrABUAABcDMxMXMzcTMxMXMzcTMwMjAycjBwPexl2OCgQKlGOZCgQJilzGXJgMBA2XBQKw/f02NgID/f05OQID/VACCjw8/fYAAAEALv+lA5L/8AADAAAXNSEVLgNkW0tLAAAAAAANAKIAAwABBAkAAABgAXgAAwABBAkAAQAyAUYAAwABBAkAAgAOATgAAwABBAkAAwBUAOQAAwABBAkABABCAKIAAwABBAkABQAaAIgAAwABBAkABgA+AEoAAwABBAkBAAAIAEIAAwABBAkBAQAKADgAAwABBAkBAgAYACAAAwABBAkBAwAMABQAAwABBAkBCgAMAAgAAwABBAkBCwAIAAAAMgA0AHAAdABOAG8AcgBtAGEAbABXAGUAaQBnAGgAdABPAHAAdABpAGMAYQBsACAAUwBpAHoAZQBHAHIAYQBkAGUARgBpAGwAbABNAGEAdABlAHIAaQBhAGwAUwB5AG0AYgBvAGwAcwBPAHUAdABsAGkAbgBlAGQALQBSAGUAZwB1AGwAYQByAFYAZQByAHMAaQBvAG4AIAAyAC4AOQA4ADkATQBhAHQAZQByAGkAYQBsACAAUwB5AG0AYgBvAGwAcwAgAE8AdQB0AGwAaQBuAGUAZAAgAFIAZQBnAHUAbABhAHIAMgAuADkAOAA5ADsARwBPAE8ARwA7AE0AYQB0AGUAcgBpAGEAbABTAHkAbQBiAG8AbABzAE8AdQB0AGwAaQBuAGUAZAAtAFIAZQBnAHUAbABhAHIAUgBlAGcAdQBsAGEAcgBNAGEAdABlAHIAaQBhAGwAIABTAHkAbQBiAG8AbABzACAATwB1AHQAbABpAG4AZQBkAEMAbwBwAHkAcgBpAGcAaAB0ACAAMgAwADIANgAgAEcAbwBvAGcAbABlACAATABMAEMALgAgACAAQQBsAGwAIABSAGkAZwBoAHQAcwAgAFIAZQBzAGUAcgB2AGUAZAAuAAA=") format("truetype");
+      }
+      .external-link .link-icon {
+        font: 1em/1 "Material Symbols Outlined";
+        font-feature-settings: "liga";
+        letter-spacing: normal;
         display: inline-block;
         margin-inline-start: 0.15em;
-        font-size: 1em;
-        vertical-align: -0.1em;
+        vertical-align: -0.12em;
       }
       a:hover {
         text-decoration: underline;
@@ -517,7 +519,7 @@
               <h1>Dany Entezari</h1>
               <p class="subtitle">
                 Mathematics of Information, <br />
-                Founder at <a class="external-link" href="https://www.bignumber.io" target="_blank" rel="noopener">Bignumber<i class="ti ti-external-link" aria-hidden="true"></i></a>, Computational Research
+                Founder at <a class="external-link" href="https://www.bignumber.io" target="_blank" rel="noopener">Bignumber<span class="link-icon" aria-hidden="true">open_in_new</span></a>, Computational Research
               </p>
               <a
                 class="btn"
@@ -558,7 +560,7 @@
           >
             <h2>About</h2>
             <p>
-              Dany Entezari is a mathematician and programmer specialized in mathematical statistics and information retrieval. He is the founder of <a class="external-link" href="https://www.bignumber.io" target="_blank" rel="noopener">Bignumber<i class="ti ti-external-link" aria-hidden="true"></i></a>, an AI research company focused on information retrieval and applications in the quantitative sciences. He has consulted and trained professionals in engineering and mathematics at Fortune 500 companies, universities, and government agencies—including IBM, AWS, Google, Halliburton, Cleveland Clinic, and Standard Chartered. MSc in High Performance Computing from the University of Edinburgh.
+              Dany Entezari is a mathematician and programmer specialized in mathematical statistics and information retrieval. He is the founder of <a class="external-link" href="https://www.bignumber.io" target="_blank" rel="noopener">Bignumber<span class="link-icon" aria-hidden="true">open_in_new</span></a>, an AI research company. He has consulted and trained professionals in engineering and mathematics at Fortune 500 companies, universities, and government agencies—including IBM, AWS, Google, Halliburton, Cleveland Clinic, and Standard Chartered. MSc in High Performance Computing from the University of Edinburgh.
             </p>
           </div>
 
